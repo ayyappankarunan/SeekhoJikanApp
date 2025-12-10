@@ -1,0 +1,66 @@
+Objective
+Build a simple Android app that uses the Jikan API to fetch and display a list of anime series, allowing users to view details and trailers.
+1. Anime List Page
+Use the Jikan API to fetch a list of popular or top-rated anime.
+Display the anime series on the first page (Home screen), showing:
+ • Title
+ • Number of Episodes
+ • Rating (e.g., MyAnimeList score)
+ • Poster Image
+API Endpoint for Top Anime:
+ https://api.jikan.moe/v4/top/anime
+
+
+2. Anime Detail Page
+When an anime is clicked, open an Anime Detail Page. On this page, display:
+ • Video Player to play the trailer if available (else show poster image)
+ • Title
+ • Plot/Synopsis
+ • Genre(s)
+ • Main Cast
+ • Number of Episodes
+ • Rating
+API Endpoint for Anime Details:
+ https://api.jikan.moe/v4/anime/{anime_id}
+
+
+3. Local Database with Room (Bonus)
+Store fetched anime data locally for offline availability.
+Use Room for database operations.
+Ensure data syncs when the app goes online.
+4. Offline Mode & Syncing
+Ensure the app functions without an internet connection.
+Sync data with the server when online.
+5. Error Handling
+Handle errors gracefully during:
+ • API calls
+ • Database operations
+ • Network changes
+6. Design Patterns & Architecture
+Use a clean and maintainable architecture (MVVM preferred).
+Best-in-Class Libraries:
+ • Retrofit – API calls
+ • Glide or Picasso – Image loading
+ • Room – Database
+ • LiveData or StateFlow – Reactive data handling
+7. Design Constraint Handling
+Suppose you cannot show profile images due to a legal change — modify the UI accordingly without breaking the layout.
+8. Problem-Solving & Personal Input
+Handle edge cases.
+Ensure robustness:
+ • Network resilience
+ • Offline support
+ • Error management
+Focus on UI/UX intuitiveness.
+Maintain well-organized and readable code.
+Deliverables
+A GitHub repository link with:
+ • Full source code
+ • A README including:
+ – Assumptions made
+ – Features implemented
+ – Known limitations
+Working app demonstration (APK optional but appreciated)
+Time Estimate
+Core functionality: 4–8 hours
+Bonus features may take additional time.
